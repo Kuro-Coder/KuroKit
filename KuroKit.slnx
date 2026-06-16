@@ -1,1 +1,10 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KuroKit.Cli/KuroKit.Cli/KuroKit.Cli.csproj" Id="58ba7489-9147-4302-a4e1-66c1e11c4ffd" />
+    <Project Path="src/KuroKit.Core/KuroKit.Core/KuroKit.Core.csproj" Id="547854f7-e9bf-4e92-8b0e-d072493a0fcb" />
+    <Project Path="src/KuroKit.Infrastructure/KuroKit.Infrastructure/KuroKit.Infrastructure.csproj" Id="757721d8-44fa-4ca1-8f17-afe9565df177" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KuroKit.UnitTests/KuroKit.UnitTests/KuroKit.UnitTests.csproj" Id="f695acc7-495f-4916-949b-20026949ee60" />
+  </Folder>
+</Solution>
